@@ -1,1 +1,42 @@
 # respostas-lista-3-LP1
+Slide 3 - Tipos
+===============
+
+## 1.
+
+- O que é um tipo de dados?
+- Para que servem os tipos?
+
+## 2.
+
+Considere o programa a seguir:
+
+```
+#include <stdio.h>
+void main (void) {
+    printf("Soma = %d\n", 100-"10");
+}
+```
+
+- O que você espera que aconteça ao compilar o programa? Por quê?
+- Quais são os tipos dos operandos na operação de subtração?
+- Transcreva a mensagem de erro de compilação e a explique.
+
+## 3.
+
+- Crie um vetor para guardar 50 temperaturas:
+    - `int temps[50];`
+- As temperaturas variam entre -100 e 100.
+- Leia as 50 temperaturas para o vetor
+- Calcule a média das temperaturas no vetor
+- Exiba a quantidade de leituras acima da média calculada
+- Em vez de `int`, use o tamanho mais econômico
+    - (Mas lembre-se que o `"%d"` do scanf só funciona com o tipo `int`.)
+
+## 4.
+
+- Qual é a diferença entre tipagem estática e dinâmica?
+- Dê exemplos de linguagens que usem tipagem estática e exemplos de linguagens
+  que usem tipagem dinâmica.
+- Por quê uma linguagem com tipagem estática é tipicamente mais rápida do que
+  uma com tipagem dinâmica? Justifique usando um exemplo.
