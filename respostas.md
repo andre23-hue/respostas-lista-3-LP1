@@ -1,5 +1,5 @@
-# respostas-lista-3-LP1
-Slide 3 - Tipos
+ respostas-lista-3-LP1
+
 ===============
 
 ## 1.
