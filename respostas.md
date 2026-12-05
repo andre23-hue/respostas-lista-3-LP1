@@ -6,9 +6,14 @@
 - O que é um tipo de dados?
 - Para que servem os tipos?
 ```
-1)a)Um tipo de dados é uma classificação de um dado, que dita tamanho, valores (por exemplo se é um char ou inteiro etc), como é armazenado na memória e quais operações são válidas.
+1)a)Um tipo de dados é uma classificação de um dado,
+que dita tamanho, valores (por exemplo se é um char ou inteiro etc),
+como é armazenado na memória e quais operações são válidas.
 
-1)b)Eles servem para melhor alocação de memória para variáveis, diferentes tipos, exigem diferentes tamanhos, recusar operações inválidas, melhorar o desempenho daquele programa por conta da melhor alocação de memória. E documentar códigos e facilitar a compreensão do código
+1)b)Eles servem para melhor alocação de memória para variáveis, diferentes tipos,
+exigem diferentes tamanhos, recusar operações inválidas, melhorar o desempenho
+daquele programa por conta da melhor alocação de memória. E documentar códigos e
+facilitar a compreensão do código
 ```
 ## 2.
 
