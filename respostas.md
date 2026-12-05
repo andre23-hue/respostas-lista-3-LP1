@@ -5,7 +5,11 @@
 
 - O que é um tipo de dados?
 - Para que servem os tipos?
+```
+1)a)Um tipo de dados é uma classificação de um dado, que dita tamanho, valores (por exemplo se é um char ou inteiro etc), como é armazenado na memória e quais operações são válidas.
 
+1)b)Eles servem para melhor alocação de memória para variáveis, diferentes tipos, exigem diferentes tamanhos, recusar operações inválidas, melhorar o desempenho daquele programa por conta da melhor alocação de memória. E documentar códigos e facilitar a compreensão do código
+```
 ## 2.
 
 Considere o programa a seguir:
@@ -21,6 +25,13 @@ void main (void) {
 - Quais são os tipos dos operandos na operação de subtração?
 - Transcreva a mensagem de erro de compilação e a explique.
 
+```
+2)a)O programa dará erro, pois, ele está tentando fazer uma operação com uma string (lista de char) com um inteiro
+
+2)b)é um inteiro e um char[3]
+
+2)c) invalid operands to binary - (have ‘int’ and ‘char *’), Significa exatamente aquilo que eu supus, houve um erro na operação, por conta dos tipos dos dados
+```
 ## 3.
 
 - Crie um vetor para guardar 50 temperaturas:
