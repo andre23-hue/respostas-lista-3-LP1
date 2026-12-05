@@ -35,7 +35,8 @@ void main (void) {
 
 2)b)é um inteiro e um char[3]
 
-2)c) invalid operands to binary - (have ‘int’ and ‘char *’), Significa exatamente aquilo que eu supus, houve um erro na operação, por conta dos tipos dos dados
+2)c) invalid operands to binary - (have ‘int’ and ‘char *’), Significa exatamente aquilo que eu supus,
+houve um erro na operação, por conta dos tipos dos dados
 ```
 ## 3.
 
