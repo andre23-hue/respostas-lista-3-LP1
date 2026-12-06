@@ -92,4 +92,4 @@ Mas em uma linguagem tipada dinâmicamente, o computador terá que pensar em qua
 seria válida (por exemplo, 100 - 10, se o computador entender como dígitos ele pode fazer que o resultado seja o dígito 0).
 
 Portanto apesar de uma certa flexibilidade que a tipagem dinâmica permite (aceita uma maior gama de tipos de dados) muitas
-vezes isso acarreta numa operação mais lenta).
+vezes isso acarreta numa operação mais lenta.
