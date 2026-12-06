@@ -13,7 +13,7 @@ como é armazenado na memória e quais operações são válidas.
 1)b)Eles servem para melhor alocação de memória para variáveis, diferentes tipos,
 exigem diferentes tamanhos, recusar operações inválidas, melhorar o desempenho
 daquele programa por conta da melhor alocação de memória. E documentar códigos e
-facilitar a compreensão do código
+facilitar a compreensão do código.
 ```
 ## 2.
 
@@ -75,3 +75,21 @@ void main (void) {
   que usem tipagem dinâmica.
 - Por quê uma linguagem com tipagem estática é tipicamente mais rápida do que
   uma com tipagem dinâmica? Justifique usando um exemplo.
+```
+4)a)Na tipagem estática, a tipagem ocorre antes da inicialização do programa, ainda na parte do código, e se mantém imutável.
+Enquanto na tipagem dinâmica, a tipagem ocorre enquanto o programa está sendo rodado, portanto, o tipo daquela variável
+pode mudar enquanto aquele programa está rodando.
+
+4)b)linguagem estática: C, typescript, C++, java e C#
+linguagem dinamica: Python,Ruby,JavaScript e PHP.
+
+4)c)Por já ter o tipo de uma variável bem definido antes do programa ser rodado, o computador além de poder realocar a
+memória de forma mais simples, ele não precisa se preocupar em verificar se operações são válidas ou não, pois já tendo
+os tipos de dados, não precisa fazer a verificação deles.
+
+um exemplo é o próprio exercício 2, no C, é mostrada a mensagem de erro, pois é um char junto a um inteiro.
+Mas em uma linguagem tipada dinâmicamente, o computador terá que pensar em qual é o tipo de variáveis, se a subtração não
+seria válida (por exemplo, 100 - 10, se o computador entender como dígitos ele pode fazer que o resultado seja o dígito 0).
+
+Portanto apesar de uma certa flexibilidade que a tipagem dinâmica permite (aceita uma maior gama de tipos de dados) muitas
+vezes isso acarreta numa operação mais lenta).
