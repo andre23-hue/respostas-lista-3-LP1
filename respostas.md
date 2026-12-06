@@ -52,7 +52,7 @@ houve um erro na operação, por conta dos tipos dos dados
 #include <stdio.h>
 
 void main (void) {
-	unsigned short int temps[5];
+	unsigned short int temps[50];
 	unsigned short int tamanho = sizeof(temps)/sizeof(temps[0]);
 	signed char temp;
 	unsigned short int soma;
