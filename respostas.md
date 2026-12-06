@@ -48,7 +48,7 @@ houve um erro na operação, por conta dos tipos dos dados
 - Exiba a quantidade de leituras acima da média calculada
 - Em vez de `int`, use o tamanho mais econômico
     - (Mas lembre-se que o `"%d"` do scanf só funciona com o tipo `int`.)
-```
+```c
 #include <stdio.h>
 
 void main (void) {
